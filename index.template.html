@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amsterdam to Budapest — September Itinerary for Four</title>
+<meta name="description" content="Top five things to see and do in Amsterdam, Salzburg, Passau, Linz, Vienna, Bratislava and Budapest, with September costs and direct booking links for a group of four.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0F262E;
+  --slate:#4A6068;
+  --paper:#E6EDEE;
+  --card:#F6F9F9;
+  --river:#256B7E;
+  --brass:#9C6F22;
+  --brass-soft:#C9A55E;
+  --rule:#C3D2D5;
+
+  --display:"Fraunces",Georgia,serif;
+  --body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+
+  --spine:104px;
+  --thumb:148px;
+  --pad:clamp(1.1rem,4vw,2.6rem);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:1.0625rem;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+
+a{color:var(--river);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--brass)}
+a:focus-visible{outline:2.5px solid var(--brass);outline-offset:3px;border-radius:2px}
+a[target="_blank"]::after{content:"\2197";font-size:.72em;vertical-align:.35em;margin-left:.12em;text-decoration:none;display:inline-block}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 var(--pad)}
+
+/* ---------- masthead ---------- */
+.masthead{padding:clamp(2.5rem,7vw,5rem) 0 clamp(1.5rem,4vw,3rem)}
+.masthead .kicker{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brass);margin:0 0 1.4rem;
+}
+.masthead h1{
+  font-family:var(--display);
+  font-optical-sizing:auto;
+  font-weight:600;
+  font-size:clamp(2.5rem,7.5vw,4.9rem);
+  line-height:.98;
+  letter-spacing:-.022em;
+  margin:0 0 1.1rem;
+}
+.masthead h1 em{font-style:italic;font-weight:300;color:var(--river)}
+.masthead .lede{max-width:46ch;font-size:1.13rem;color:var(--slate);margin:0 0 2.4rem}
+
+/* route chart — the signature element */
+.chart{margin:0 0 2.2rem;overflow-x:auto;padding-bottom:.4rem}
+.chart__inner{min-width:660px;position:relative;padding:2.6rem 0 .4rem}
+.chart__line{position:absolute;left:0;right:0;top:2.6rem;height:2px;background:linear-gradient(90deg,var(--rule),var(--river) 22%,var(--river) 78%,var(--rule))}
+.chart__stops{display:flex;justify-content:space-between;position:relative}
+.stop{flex:1;text-align:left;position:relative}
+.stop__peg{width:11px;height:11px;border-radius:50%;background:var(--brass);border:2px solid var(--paper);position:absolute;top:-2.6rem;margin-top:-4px;left:0}
+.stop__peg--start{background:var(--river)}
+.stop a{display:block;font-family:var(--display);font-weight:600;font-size:1rem;letter-spacing:-.01em;text-decoration:none;color:var(--ink);line-height:1.2}
+.stop a:hover{color:var(--brass)}
+.stop span{display:block;font-family:var(--mono);font-size:.66rem;color:var(--slate);letter-spacing:.05em;margin-top:.25rem}
+
+.tally{display:flex;flex-wrap:wrap;gap:.5rem 2.4rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:1rem 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--slate)}
+.tally b{color:var(--ink);font-weight:500}
+
+.notice{
+  margin:2.4rem 0 0;padding:1rem 1.2rem;background:var(--card);
+  border-left:3px solid var(--brass-soft);font-size:.94rem;color:var(--slate);max-width:62ch;
+}
+.notice strong{color:var(--ink)}
+
+/* ---------- city sections ---------- */
+.port{
+  display:grid;grid-template-columns:var(--spine) 1fr;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+  border-top:1px solid var(--rule);
+  scroll-margin-top:1rem;
+}
+.port__spine{position:relative}
+.port__spine::before{content:"";position:absolute;left:5px;top:.7rem;bottom:-6rem;width:1px;background:var(--rule)}
+.port:last-of-type .port__spine::before{bottom:auto;height:3rem}
+.port__peg{position:absolute;left:0;top:.55rem;width:11px;height:11px;border-radius:50%;background:var(--brass)}
+.port__km{position:absolute;left:0;top:2rem;font-family:var(--mono);font-size:.68rem;line-height:1.45;color:var(--slate);letter-spacing:.02em;width:88px}
+.port__km b{display:block;color:var(--ink);font-weight:500}
+
+.port__head{max-width:60ch}
+.eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin:0 0 .55rem}
+.port h2{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:-.02em;line-height:1.02;margin:0 0 .7rem}
+.port__lede{color:var(--slate);margin:0 0 1.5rem;font-size:1.06rem}
+
+.facts{list-style:none;margin:0 0 2.4rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
+.facts li{font-family:var(--mono);font-size:.72rem;letter-spacing:.02em;background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:.28rem .7rem;color:var(--slate)}
+
+/* the five picks */
+.picks{list-style:none;counter-reset:pick;margin:0;padding:0;display:grid;gap:1.1rem}
+.pick{
+  counter-increment:pick;
+  background:var(--card);
+  border:1px solid var(--rule);
+  border-radius:3px;
+  padding:1.3rem 1.4rem 1.1rem;
+  display:grid;
+  grid-template-columns:2.4rem var(--thumb) 1fr;
+  gap:0 1.2rem;
+  align-items:start;
+}
+.pick::before{
+  content:counter(pick);
+  font-family:var(--display);font-weight:700;font-size:1.5rem;
+  color:var(--brass-soft);line-height:1;padding-top:.15rem;
+}
+.pick__body{min-width:0}
+.pick h3{font-family:var(--display);font-weight:600;font-size:1.24rem;letter-spacing:-.01em;margin:0 0 .45rem;line-height:1.2}
+.pick p{margin:0 0 .95rem;font-size:1rem}
+
+/* photo slot */
+.shot{
+  position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;
+  border-radius:2px;background:#D5E0E2;
+  border:1px solid var(--rule);
+}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot__art{position:absolute;inset:0;width:100%;height:100%;display:block}
+.shot img{position:absolute;inset:0;z-index:1}
+.shot__credit{
+  display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.04em;
+  color:#8FA3A8;margin-top:.32rem;line-height:1.3;
+}
+
+.meta{margin:0;display:grid;gap:.42rem;border-top:1px dashed var(--rule);padding-top:.85rem}
+.meta > div{display:grid;grid-template-columns:5.2rem 1fr;gap:.8rem;align-items:baseline}
+.meta dt{font-family:var(--mono);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:var(--brass);margin:0}
+.meta dd{margin:0;font-size:.95rem;color:var(--slate)}
+.meta dd b{font-family:var(--mono);font-weight:500;color:var(--ink);font-size:.9rem}
+
+.aside{
+  margin-top:1.6rem;padding:1.15rem 1.3rem;
+  border:1px solid var(--rule);border-left:3px solid var(--river);
+  font-size:.95rem;color:var(--slate);
+}
+.aside h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--river);margin:0 0 .6rem;font-weight:500}
+.aside p{margin:0 0 .6rem}
+.aside p:last-child{margin:0}
+.aside strong{color:var(--ink)}
+
+.subtotal{
+  margin:1.3rem 0 0;font-family:var(--mono);font-size:.82rem;letter-spacing:.02em;
+  color:var(--ink);border-top:2px solid var(--ink);padding-top:.7rem;
+}
+.subtotal span{color:var(--slate)}
+
+/* ---------- tables & closing ---------- */
+.closing{border-top:1px solid var(--rule);padding:clamp(2.6rem,6vw,4.4rem) 0 5rem}
+.closing h2{font-family:var(--display);font-weight:600;font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.02em;margin:0 0 1.4rem}
+.closing h3{font-family:var(--display);font-weight:600;font-size:1.3rem;margin:2.6rem 0 .8rem}
+.closing p{max-width:66ch;color:var(--slate)}
+.closing ul{max-width:66ch;color:var(--slate);padding-left:1.1rem}
+.closing li{margin-bottom:.5rem}
+.closing li strong{color:var(--ink)}
+
+table{width:100%;border-collapse:collapse;margin:1.2rem 0 0;font-size:.95rem}
+caption{text-align:left;font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);padding-bottom:.7rem}
+th,td{text-align:left;padding:.62rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:400}
+td.num{font-family:var(--mono);font-size:.9rem;white-space:nowrap}
+tfoot td{border-bottom:none;border-top:2px solid var(--ink);font-weight:700}
+.tablescroll{overflow-x:auto}
+
+footer{border-top:1px solid var(--rule);padding:2rem 0 3rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;color:var(--slate);line-height:1.7}
+footer a{color:var(--slate)}
+
+/* ---------- responsive ---------- */
+@media (max-width:860px){
+  :root{--thumb:118px}
+}
+@media (max-width:700px){
+  .port{grid-template-columns:1fr;gap:0}
+  .port__spine{height:2.4rem;margin-bottom:.4rem}
+  .port__spine::before{display:none}
+  .port__km{top:1.4rem;left:1.5rem;width:auto;white-space:nowrap}
+  .port__km b{display:inline;margin-right:.4rem}
+  .pick{grid-template-columns:1.9rem 1fr;padding:1.1rem 1rem 1rem}
+  .pick .shot-cell{grid-column:1 / -1;order:-1;margin-bottom:.9rem}
+  .shot{aspect-ratio:16/9}
+  .meta > div{grid-template-columns:1fr;gap:.05rem}
+}
+
+/* ---------- print ---------- */
+@media print{
+  :root{--paper:#fff;--card:#fff}
+  body{font-size:10.5pt;line-height:1.45}
+  .chart,.notice{display:none}
+  .port{break-inside:auto;page-break-inside:auto;border-top:1pt solid #999}
+  .pick{break-inside:avoid;page-break-inside:avoid;border:.5pt solid #bbb}
+  a{color:#000;text-decoration:none}
+  a[target="_blank"]::after{content:""}
+  .aside{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<svg id="art-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+<style>
+  .sky{fill:#DDE8EA}.gnd{fill:#C3D4D7}.s1{fill:#8199A0}.s2{fill:#5D7C86}.s3{fill:#C9A55E}
+</style>
+</defs>
+
+<symbol id="a-museum" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="70" width="120" height="20"/><path class="s1" d="M22 70V38h76v32z"/><path class="s2" d="M60 18l42 22H18z"/><g class="s2"><rect x="32" y="44" width="6" height="26"/><rect x="47" y="44" width="6" height="26"/><rect x="62" y="44" width="6" height="26"/><rect x="77" y="44" width="6" height="26"/></g></symbol>
+
+<symbol id="a-house" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="74" width="120" height="16"/><path class="s1" d="M18 74V34h26v40z"/><path class="s1" d="M76 74V40h26v34z"/><path class="s2" d="M48 74V22h26v52z"/><path class="s2" d="M61 12l17 12H44z"/><g class="sky"><rect x="55" y="32" width="6" height="9"/><rect x="66" y="32" width="6" height="9"/><rect x="55" y="48" width="6" height="9"/><rect x="66" y="48" width="6" height="9"/></g></symbol>
+
+<symbol id="a-boat" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="58" width="120" height="32"/><path class="s2" d="M24 56h72l-9 14H33z"/><rect class="s1" x="38" y="40" width="44" height="16" rx="2"/><g class="sky"><rect x="44" y="45" width="7" height="6"/><rect x="56" y="45" width="7" height="6"/><rect x="68" y="45" width="7" height="6"/></g><path class="s1" d="M10 76h30v3H10zm44 0h56v3H54zM20 84h44v3H20z"/></symbol>
+
+<symbol id="a-windmill" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="72" width="120" height="18"/><path class="s1" d="M46 72l6-38h16l6 38z"/><path class="s2" d="M60 22l12 12H48z"/><g class="s2"><rect x="57" y="6" width="6" height="52" transform="rotate(30 60 32)"/><rect x="57" y="6" width="6" height="52" transform="rotate(120 60 32)"/></g><circle class="s3" cx="60" cy="32" r="4"/></symbol>
+
+<symbol id="a-fortress" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><path class="gnd" d="M0 90l34-32h52l34 32z"/><path class="s1" d="M32 60V36h56v24z"/><path class="s2" d="M40 36V22h12v14zm34 0V18h14v18z"/><g class="s2"><rect x="32" y="30" width="7" height="7"/><rect x="55" y="30" width="7" height="7"/></g><rect class="sky" x="57" y="46" width="7" height="14"/></symbol>
+
+<symbol id="a-music" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><g class="s2"><rect x="46" y="18" width="5" height="44"/><rect x="80" y="12" width="5" height="44"/><path d="M46 18l39-6v9l-39 6z"/></g><circle class="s2" cx="40" cy="62" r="10"/><circle class="s2" cx="74" cy="56" r="10"/><path class="s3" d="M20 78h80v3H20z"/></symbol>
+
+<symbol id="a-alps" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><path class="s1" d="M0 66l34-42 26 42z"/><path class="s2" d="M44 66l30-34 46 34z"/><path class="sky" d="M34 24l9 11H25zm40 8l8 9H66z"/><rect class="gnd" y="66" width="120" height="24"/><path class="s1" opacity=".5" d="M12 74h38v3H12zm56 6h44v3H68z"/></symbol>
+
+<symbol id="a-garden" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="30" width="120" height="60"/><g class="s1"><rect x="12" y="40" width="30" height="16" rx="2"/><rect x="78" y="40" width="30" height="16" rx="2"/><rect x="12" y="66" width="30" height="16" rx="2"/><rect x="78" y="66" width="30" height="16" rx="2"/></g><circle class="s2" cx="60" cy="61" r="13"/><rect class="s2" x="57" y="34" width="6" height="20"/><circle class="s3" cx="60" cy="32" r="5"/></symbol>
+
+<symbol id="a-domes" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="76" width="120" height="14"/><path class="s1" d="M26 76V44h68v32z"/><path class="s2" d="M60 24c9 0 15 8 15 20H45c0-12 6-20 15-20z"/><g class="s2"><rect x="22" y="34" width="12" height="42"/><rect x="86" y="34" width="12" height="42"/><path d="M28 22l7 12H21zm64 0l7 12H85z"/></g><rect class="sky" x="55" y="58" width="10" height="18" rx="5"/></symbol>
+
+<symbol id="a-organ" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="76" width="120" height="14"/><g class="s1"><rect x="16" y="40" width="9" height="36" rx="4"/><rect x="29" y="28" width="9" height="48" rx="4"/><rect x="42" y="16" width="9" height="60" rx="4"/><rect x="69" y="16" width="9" height="60" rx="4"/><rect x="82" y="28" width="9" height="48" rx="4"/><rect x="95" y="40" width="9" height="36" rx="4"/></g><rect class="s2" x="55" y="8" width="10" height="68" rx="5"/><rect class="s3" x="10" y="72" width="100" height="4"/></symbol>
+
+<symbol id="a-rivers" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><path class="s1" d="M0 8c26 12 40 22 46 34l-14 6C26 36 14 26 0 20z"/><path class="s2" d="M120 8C94 20 80 30 74 42l14 6c6-16 18-26 32-32z"/><path class="gnd" d="M0 90h120V50c-22-4-38 6-60 6s-38-10-60-6z"/><path class="s2" opacity=".55" d="M60 44l10 10H50z"/></symbol>
+
+<symbol id="a-glass" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="78" width="120" height="12"/><path class="s1" d="M38 16h44c0 22-11 26-16 30v18h12v8H42v-8h12V46c-5-4-16-8-16-30z"/><path class="s3" d="M46 24h28c-1 10-6 14-14 14s-13-4-14-14z"/><g class="s2"><rect x="14" y="52" width="10" height="26" rx="4"/><rect x="96" y="46" width="10" height="32" rx="4"/></g></symbol>
+
+<symbol id="a-tram" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><path class="gnd" d="M0 90V72l120-46v64z"/><path class="s1" d="M0 78V74l120-46v5z"/><g transform="rotate(-21 60 48)"><rect class="s2" x="40" y="34" width="44" height="22" rx="3"/><g class="sky"><rect x="45" y="39" width="9" height="9"/><rect x="58" y="39" width="9" height="9"/><rect x="71" y="39" width="9" height="9"/></g><circle class="s2" cx="50" cy="59" r="4"/><circle class="s2" cx="74" cy="59" r="4"/></g><path class="s3" d="M96 18l6 8h-12z"/></symbol>
+
+<symbol id="a-screen" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="s2" x="12" y="14" width="96" height="62" rx="3"/><g class="s1"><rect x="20" y="22" width="18" height="18"/><rect x="42" y="22" width="18" height="18"/><rect x="86" y="22" width="14" height="18"/><rect x="20" y="44" width="14" height="24"/><rect x="60" y="50" width="40" height="18"/></g><g class="s3"><rect x="64" y="22" width="18" height="18"/><rect x="38" y="48" width="16" height="16"/></g></symbol>
+
+<symbol id="a-gothic" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="78" width="120" height="12"/><path class="s1" d="M30 78V50h60v28z"/><path class="s2" d="M60 6l16 44H44z"/><rect class="s2" x="52" y="44" width="16" height="34"/><g class="sky"><path d="M57 56c3 0 5 2 5 5v10h-10V61c0-3 2-5 5-5z"/></g><path class="s3" d="M60 2l3 6h-6z"/></symbol>
+
+<symbol id="a-palace" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="74" width="120" height="16"/><path class="s1" d="M4 74V44h112v30z"/><path class="s2" d="M44 74V32h32v42z"/><path class="s2" d="M60 20l20 12H40z"/><g class="sky"><rect x="12" y="52" width="7" height="12"/><rect x="25" y="52" width="7" height="12"/><rect x="88" y="52" width="7" height="12"/><rect x="101" y="52" width="7" height="12"/><rect x="56" y="44" width="8" height="14"/></g></symbol>
+
+<symbol id="a-gate" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="80" width="120" height="10"/><path class="s1" d="M6 80V56h18v24zm90 0V56h18v24z"/><rect class="s2" x="40" y="24" width="40" height="56"/><path class="sky" d="M60 52c7 0 12 6 12 14v14H48V66c0-8 5-14 12-14z"/><path class="s2" d="M60 4c7 6 11 12 11 20H49c0-8 4-14 11-20z"/><path class="s3" d="M60 0l2 5h-4z"/></symbol>
+
+<symbol id="a-bluechurch" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="80" width="120" height="10"/><path class="s1" d="M34 80V44h52v36z"/><rect class="s2" x="76" y="26" width="20" height="54" rx="4"/><path class="s2" d="M86 12c6 5 9 10 9 16H77c0-6 3-11 9-16z"/><g class="sky"><circle cx="86" cy="40" r="5"/><path d="M48 58c4 0 7 3 7 8v14H41V66c0-5 3-8 7-8z"/></g><path class="s3" d="M86 6l2 6h-4z"/></symbol>
+
+<symbol id="a-ruin" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><path class="gnd" d="M0 90V64l30-14 34 6 56-18v52z"/><path class="s1" d="M28 50V26h14v24zm22-2V18h10v30z"/><path class="s2" d="M68 46V22h12v10h10v14z"/><path class="s2" d="M92 40V24h10v16z"/><path class="s1" opacity=".6" d="M14 56h8v8h-8z"/></symbol>
+
+<symbol id="a-ufo" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="70" width="120" height="20"/><path class="s1" d="M50 70V26h8v44zm14 0V26h8v44z"/><ellipse class="s2" cx="60" cy="24" rx="34" ry="9"/><path class="s2" d="M46 18c3-7 8-11 14-11s11 4 14 11z"/><path class="s1" d="M0 66h120v5H0z"/><g class="s3"><rect x="42" y="21" width="6" height="4"/><rect x="72" y="21" width="6" height="4"/></g></symbol>
+
+<symbol id="a-parliament" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="76" width="120" height="14"/><path class="s1" d="M6 76V52h108v24z"/><rect class="s2" x="46" y="34" width="28" height="42"/><path class="s2" d="M60 10c8 8 12 16 12 24H48c0-8 4-16 12-24z"/><g class="s2"><path d="M20 52V40l5-8 5 8v12zm70 0V40l5-8 5 8v12z"/></g><g class="sky"><rect x="55" y="46" width="10" height="12"/><rect x="14" y="60" width="6" height="10"/><rect x="100" y="60" width="6" height="10"/></g><path class="s3" d="M60 4l3 7h-6z"/></symbol>
+
+<symbol id="a-bath" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><path class="s1" d="M12 54V34h96v20z"/><path class="s2" d="M60 12c11 0 18 9 18 22H42c0-13 7-22 18-22z"/><rect class="gnd" y="54" width="120" height="36"/><g class="s2" opacity=".45"><path d="M0 64c14 6 28-6 42 0s28 6 42 0 22 4 36 0v6c-14 4-24 0-36 0s-28 6-42 0-28 6-42 0z"/></g><g class="s1" opacity=".5"><rect x="34" y="20" width="4" height="10" rx="2"/><rect x="82" y="20" width="4" height="10" rx="2"/></g><path class="s3" d="M56 32h8v22h-8z" opacity=".5"/></symbol>
+
+<symbol id="a-bastion" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="74" width="120" height="16"/><rect class="s1" x="8" y="52" width="104" height="22"/><g class="s2"><path d="M22 52V38l8-12 8 12v14zm30 0V34l8-14 8 14v18zm30 0V38l8-12 8 12v14z"/></g><g class="sky"><path d="M16 60h8v14h-8zm30 0h8v14h-8zm30 0h8v14h-8z"/></g><path class="s3" d="M60 14l2 6h-4z"/></symbol>
+
+<symbol id="a-bridge" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="62" width="120" height="28"/><g class="s2"><rect x="24" y="18" width="9" height="44"/><rect x="87" y="18" width="9" height="44"/></g><path class="s1" d="M0 56h120v6H0z"/><path fill="none" stroke="#5D7C86" stroke-width="3" d="M0 30c14 4 22 18 28 18s16-14 32-14 26 14 32 14 14-14 28-18"/><g class="s3"><rect x="22" y="12" width="13" height="5"/><rect x="85" y="12" width="13" height="5"/></g><path class="s1" opacity=".5" d="M10 76h34v3H10zm60 6h42v3H70z"/></symbol>
+
+<symbol id="a-basilica" viewBox="0 0 120 90"><rect class="sky" width="120" height="90"/><rect class="gnd" y="78" width="120" height="12"/><path class="s1" d="M18 78V50h84v28z"/><path class="s2" d="M60 20c13 0 22 12 22 30H38c0-18 9-30 22-30z"/><g class="s2"><rect x="14" y="34" width="14" height="44"/><rect x="92" y="34" width="14" height="44"/></g><g class="sky"><rect x="54" y="58" width="12" height="20" rx="6"/><rect x="17" y="44" width="8" height="10"/><rect x="95" y="44" width="8" height="10"/></g><path class="s3" d="M60 12l3 7h-6z"/></symbol>
+</svg>
+
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">September · Four travellers · Seven cities</p>
+    <h1>Amsterdam<br>to <em>Budapest</em></h1>
+    <p class="lede">The top five things worth your time in each city, what they cost for four people, and exactly where to book them. Built for an unhurried pace — funiculars over staircases, benches over queues.</p>
+
+    <div class="chart" role="img" aria-label="Route from Amsterdam through Salzburg, Passau, Linz, Vienna and Bratislava to Budapest, following the Danube downstream.">
+      <div class="chart__inner">
+        <div class="chart__line"></div>
+        <div class="chart__stops">
+          <div class="stop"><span class="stop__peg stop__peg--start"></span><a href="#amsterdam">Amsterdam</a><span>North Sea</span></div>
+          <div class="stop"><span class="stop__peg"></span><a href="#salzburg">Salzburg</a><span>Salzach</span></div>
+          <div class="stop"><span class="stop__peg"></span><a href="#passau">Passau</a><span>km 2226</span></div>
+          <div class="stop"><span class="stop__peg"></span><a href="#linz">Linz</a><span>km 2135</span></div>
+          <div class="stop"><span class="stop__peg"></span><a href="#vienna">Vienna</a><span>km 1929</span></div>
+          <div class="stop"><span class="stop__peg"></span><a href="#bratislava">Bratislava</a><span>km 1868</span></div>
+          <div class="stop"><span class="stop__peg"></span><a href="#budapest">Budapest</a><span>km 1646</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tally">
+      <div>Cities <b>7</b></div>
+      <div>Attractions <b>35</b></div>
+      <div>Currencies <b>EUR · HUF</b></div>
+      <div>Group <b>4 adults, 60–70s</b></div>
+      <div>Season <b>September</b></div>
+    </div>
+
+    <div class="notice">
+      <strong>Read this first.</strong> Prices are 2026 published adult rates, gathered mid-2026, and they move. Treat every figure as a planning estimate and confirm on the official site when you book. Danube kilometre markers count <em>upstream</em> from the Black Sea, which is why the numbers fall as you travel east.
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ===================== AMSTERDAM ===================== -->
+<section class="port" id="amsterdam">
+  <div class="port__spine"><span class="port__peg"></span><span class="port__km"><b>Start</b>Sea level</span></div>
+  <div>
+    <header class="port__head">
+      <p class="eyebrow">Stop one · Netherlands</p>
+      <h2>Amsterdam</h2>
+      <p class="port__lede">Flat, walkable and dense with world-class museums — but the big three sell out weeks ahead and half the joy is on the water rather than the pavement. Book the museums before you book anything else on this trip.</p>
+      <ul class="facts">
+        <li>September: 12–19 °C, showers likely</li>
+        <li>Flat, cobbled in places</li>
+        <li>Currency: euro</li>
+        <li>Trams run everywhere</li>
+      </ul>
+    </header>
+
+    <ol class="picks">
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Rijksmuseum" data-mark="A" data-alt="The Rijksmuseum building in Amsterdam"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-museum"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Rijksmuseum</h3>
+          <p>Rembrandt's <em>Night Watch</em>, four Vermeers and 800 years of Dutch history in a building that is itself the exhibit. Lifts to every floor, benches in the main galleries, and free wheelchairs and folding stools at the cloakroom.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€25 each · <b>€100</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.rijksmuseum.nl/en/tickets" target="_blank" rel="noopener">rijksmuseum.nl</a> — timed entry required even with a pass. Two to three days ahead is usually enough.</dd></div>
+            <div><dt>Time</dt><dd>2–3 hours. Follow the Gallery of Honour and skip the rest if energy is short.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Anne Frank House" data-mark="A" data-alt="The Anne Frank House on the Prinsengracht"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-house"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Anne Frank House</h3>
+          <p>The hardest ticket in the city and the most affecting hour. Be warned about the building: the route through the Secret Annexe involves steep, narrow original staircases with no lift, and it cannot be shortened once you are inside. If stairs are a problem for anyone in the group, the ground-floor exhibition alone is still worth going for.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€16.50 each · <b>€66</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.annefrank.org/en/museum/tickets/" target="_blank" rel="noopener">annefrank.org</a> only — no third-party sellers, no door sales. Tickets release roughly six weeks ahead and go within hours. Set a calendar reminder.</dd></div>
+            <div><dt>Time</dt><dd>About 90 minutes.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Van Gogh Museum" data-mark="A" data-alt="The Van Gogh Museum on Museumplein"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-museum"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Van Gogh Museum</h3>
+          <p>Nearly 200 paintings and 500 drawings, hung chronologically so you watch the style arrive. Calmer than the Rijksmuseum and easier on the legs — one building, four floors, good lifts.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€25 each · <b>€100</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.vangoghmuseum.nl/en/visit/tickets" target="_blank" rel="noopener">vangoghmuseum.nl</a> — online only, timed slots, sells out in high season. Note it is <em>not</em> covered by the Museumkaart.</dd></div>
+            <div><dt>Time</dt><dd>2 hours. It sits on Museumplein, five minutes from the Rijksmuseum.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Canals of Amsterdam" data-mark="A" data-alt="Canal and bridges in central Amsterdam"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-boat"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Covered canal cruise</h3>
+          <p>The single best value in Amsterdam and the least tiring way to understand the city's shape. Take a covered boat — September rain is a real possibility — and go at dusk if you can, when the bridges are lit.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€15–22 each · <b>€60–90</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.lovers.nl/en/" target="_blank" rel="noopener">Lovers</a> or <a href="https://www.stromma.com/en-nl/amsterdam/" target="_blank" rel="noopener">Stromma</a> direct, or <a href="https://www.getyourguide.com/amsterdam-l36/" target="_blank" rel="noopener">GetYourGuide</a> for free cancellation. Departures from Central Station, the Rijksmuseum and near Anne Frank House. Same-day is usually fine.</dd></div>
+            <div><dt>Access</dt><dd>Step down into the boat; crews help. Ask for a low-step departure when booking if needed.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Zaanse Schans" data-mark="A" data-alt="Windmills at Zaanse Schans"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-windmill"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Zaanse Schans, Volendam &amp; Marken — half day</h3>
+          <p>Working windmills, a clog maker, a cheese farm and a fishing village on the IJsselmeer. It is unashamedly the postcard version of the Netherlands, and it is a lovely, flat, coach-based half day that asks very little of your knees. September light on the polder is superb.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€34–46 each · <b>€135–185</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.getyourguide.com/amsterdam-l36/" target="_blank" rel="noopener">GetYourGuide</a> or <a href="https://www.viator.com/Amsterdam/d525" target="_blank" rel="noopener">Viator</a>, 2–3 days ahead. Pick a tour with hotel-area pickup rather than a distant meeting point.</dd></div>
+            <div><dt>Time</dt><dd>5–6 hours, mostly seated.</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <h4>Passes and practicalities</h4>
+      <p><strong><a href="https://www.museumkaart.nl/" target="_blank" rel="noopener">Museumkaart</a>, €69:</strong> covers the Rijksmuseum but <em>not</em> Van Gogh or Anne Frank. It only pays off at three or more covered museums, so for this shortlist it does not.</p>
+      <p><strong><a href="https://www.iamsterdam.com/en/i-am/i-amsterdam-city-card" target="_blank" rel="noopener">I amsterdam City Card</a>, from about €28 a day:</strong> includes the Rijksmuseum, a canal cruise and public transport. Worth costing out if you add a fourth or fifth museum.</p>
+      <p><strong>The bikes are the hazard, not the cars.</strong> Look right before stepping off any kerb, and never stand still in a red-paved lane.</p>
+    </div>
+
+    <p class="subtotal">Amsterdam, all five: about <b>€116–135</b> per person <span>· €465–540 for four</span></p>
+  </div>
+</section>
+
+<!-- ===================== SALZBURG ===================== -->
+<section class="port" id="salzburg">
+  <div class="port__spine"><span class="port__peg"></span><span class="port__km"><b>Salzach</b>Inland, 140 km south of the Danube</span></div>
+  <div>
+    <header class="port__head">
+      <p class="eyebrow">Stop two · Austria</p>
+      <h2>Salzburg</h2>
+      <p class="port__lede">A baroque old town small enough to cross in twenty minutes, wrapped around a river and pinned by a fortress on a rock. September is the sweet spot: the festival crowds have gone, the terraces are still open, and the Alps are visible on clear mornings.</p>
+      <ul class="facts">
+        <li>September: 10–20 °C</li>
+        <li>Compact but hilly and cobbled</li>
+        <li>Currency: euro</li>
+        <li>Funicular avoids the climb</li>
+      </ul>
+    </header>
+
+    <ol class="picks">
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Hohensalzburg Fortress" data-mark="S" data-alt="Hohensalzburg Fortress above Salzburg"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-fortress"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Hohensalzburg Fortress</h3>
+          <p>The largest fully preserved castle in central Europe, nine hundred years old, with the best view in Austria from its ramparts. Take the FestungsBahn funicular — the footpath is a genuinely steep fifteen-minute haul and there is no reason to do it.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€15.50 basic with funicular, €19.20 all-inclusive (adds the Princely Rooms and Magic Theatre) · <b>€62–77</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.salzburg-burgen.at/en/hohensalzburg-fortress/" target="_blank" rel="noopener">salzburg-burgen.at</a>, or at the funicular base on Festungsgasse. Rarely sells out; buying online skips the ticket queue.</dd></div>
+            <div><dt>Time</dt><dd>2–3 hours. Open 8.30–20.00 in September — late afternoon is quietest and best for photographs.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Mozart's birthplace" data-mark="S" data-alt="Mozart's birthplace on the Getreidegasse"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-music"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Mozart's Birthplace, Getreidegasse 9</h3>
+          <p>The yellow house where he was born in 1756, now a museum of family instruments, letters and portraits. It is narrow, vertical and can be crowded — go at opening or in the last hour. The combined ticket adds Mozart's Residence across the river, a roomier and often more interesting museum.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€15 single, €23 combined with the Residence · <b>€60–92</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://mozarteum.at/en/museums" target="_blank" rel="noopener">mozarteum.at</a>, or at the door. Reduced rate €12 / €20 — ask, as seniors sometimes qualify.</dd></div>
+            <div><dt>Time</dt><dd>1 hour, or 2 for both houses.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Salzkammergut" data-mark="S" data-alt="Lakes and mountains of the Salzkammergut"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-alps"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Sound of Music tour</h3>
+          <p>Four hours in a comfortable coach through the film locations and out into the Salzkammergut lake country to Mondsee. Even for sceptics, the scenery does the heavy lifting — this is the easiest way to see the Alpine foothills without walking a step.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Around €60 each · <b>€240</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.panoramatours.com/en/salzburg/sound-of-music-tour/" target="_blank" rel="noopener">Panorama Tours</a> or <a href="https://www.bobstours.com/" target="_blank" rel="noopener">Bob's Special Tours</a> direct — both run daily from Mirabellplatz. Book 3–4 days ahead in September. Bob's uses minibuses, which suit small groups better.</dd></div>
+            <div><dt>Time</dt><dd>4 hours, seated, with two or three short stops.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Mirabell Palace" data-mark="S" data-alt="Mirabell Palace gardens with the fortress behind"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-garden"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Mirabell Palace and Gardens</h3>
+          <p>Free, flat, formally planted and full of benches — the ideal counterweight to a fortress morning. The Pegasus fountain and the Do-Re-Mi steps are here. The Marble Hall upstairs is one of Europe's loveliest small concert rooms and is open to walk through when no event is on.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Gardens free · <b>€0</b></dd></div>
+            <div><dt>Book</dt><dd>Nothing needed. Evening chamber concerts in the Marble Hall run €35–45 — book at <a href="https://www.salzburger-schlosskonzerte.at/en/" target="_blank" rel="noopener">salzburger-schlosskonzerte.at</a>.</dd></div>
+            <div><dt>Time</dt><dd>45 minutes to wander. Ten minutes' level walk from the old town across the Makartsteg.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Salzburg Cathedral" data-mark="S" data-alt="Salzburg Cathedral on Residenzplatz"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-domes"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>DomQuartier</h3>
+          <p>A single circuit through the cathedral galleries, the Residenz state rooms, the cathedral museum and St Peter's — all connected on one level by the archbishops' original raised walkways, so you see four museums without going up and down stairs between them. The smartest ticket in the city for anyone conserving energy.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>About €14–15 each · <b>€56–60</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.domquartier.at/en/" target="_blank" rel="noopener">domquartier.at</a> or at the door on Residenzplatz. Closed Tuesdays outside high summer — check before you go.</dd></div>
+            <div><dt>Time</dt><dd>2 hours for the full circuit; you can leave at several points.</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <h4>Passes and practicalities</h4>
+      <p><strong><a href="https://www.salzburgcard.com/en/" target="_blank" rel="noopener">Salzburg Card</a></strong> covers the fortress and funicular, Mozart's Birthplace, the DomQuartier and all city buses on one 24-, 48- or 72-hour ticket. The winter rate is €35 for 24 hours and the September rate is higher — check the site for the summer price. With three or more of the above in a day it pays for itself.</p>
+      <p><strong>The old town is cobbled throughout.</strong> Firm-soled shoes, not smooth ones.</p>
+    </div>
+
+    <p class="subtotal">Salzburg, all five: about <b>€105–120</b> per person <span>· €420–480 for four</span></p>
+  </div>
+</section>
+
+<!-- ===================== PASSAU ===================== -->
+<section class="port" id="passau">
+  <div class="port__spine"><span class="port__peg"></span><span class="port__km"><b>km 2226</b>Danube · Bavaria</span></div>
+  <div>
+    <header class="port__head">
+      <p class="eyebrow">Stop three · Germany</p>
+      <h2>Passau</h2>
+      <p class="port__lede">The city of three rivers, where the green Inn and the black Ilz meet the grey Danube and briefly run in visible stripes. Small, pastel, Italianate, and comfortably seen in a day — the whole riverside old town is flat.</p>
+      <ul class="facts">
+        <li>September: 10–20 °C</li>
+        <li>Old town flat; fortress is high</li>
+        <li>Currency: euro</li>
+        <li>Half-day is enough</li>
+      </ul>
+    </header>
+
+    <ol class="picks">
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="St. Stephen's Cathedral, Passau" data-mark="P" data-alt="Interior of St Stephen's Cathedral, Passau"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-organ"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>The organ concert at St Stephen's Cathedral</h3>
+          <p>Seventeen thousand nine hundred and seventy-four pipes across five organ works, played from one console — the largest cathedral organ in the world, and the reason most people come to Passau. The midday recital is thirty minutes and you feel it in the pews. This is the one thing here you should plan the day around.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€6 each, reduced €3; cathedral entry free · <b>€24</b> for four</dd></div>
+            <div><dt>Book</dt><dd>No advance booking — pay at the cathedral door. Midday concerts run daily except Sundays and holidays, 2 May to 31 October. Schedule at <a href="https://tourismus.passau.de/en/" target="_blank" rel="noopener">tourismus.passau.de</a>. Arrive 25 minutes early for a seat under the nave.</dd></div>
+            <div><dt>Time</dt><dd>30 minutes plus queueing. Thursday evening recitals at 19.30 are longer and cost more.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Veste Oberhaus" data-mark="P" data-alt="Veste Oberhaus fortress above the Danube"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-fortress"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Veste Oberhaus</h3>
+          <p>The bishops' fortress on the ridge opposite, now a city museum, with the definitive view down onto the confluence. Take the OberhausBahn shuttle bus from Rathausplatz rather than walking up — the path is steep and long.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Museum about €12 each; shuttle bus about €4 return · <b>€60–65</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.oberhausmuseum.de/" target="_blank" rel="noopener">oberhausmuseum.de</a> — buy at the door. Open daily to late October; check hours, as it closes on some Mondays.</dd></div>
+            <div><dt>Time</dt><dd>2 hours including the ride. The battlement viewpoint alone is worth the shuttle fare.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Passau" data-mark="P" data-alt="The confluence of the Danube, Inn and Ilz at Passau"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-rivers"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>The Three Rivers Corner</h3>
+          <p>Walk to the tip of the peninsula at Dreiflüsseeck and watch three differently coloured rivers refuse to mix. It takes ten flat minutes from the cathedral along the Danube promenade, costs nothing, and there are benches at the point.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Free · <b>€0</b></dd></div>
+            <div><dt>Book</dt><dd>Nothing needed. Best after rain, when the colour contrast is strongest.</dd></div>
+            <div><dt>Time</dt><dd>30–45 minutes there and back.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Inn (river)" data-mark="P" data-alt="The river Inn"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-boat"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Three Rivers boat cruise</h3>
+          <p>Forty-five minutes on the water covering all three rivers and both fortresses, with commentary. If Veste Oberhaus feels like too much climbing, do this instead — you get the same geography from a padded seat.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€12–14 each · <b>€48–56</b> for four</dd></div>
+            <div><dt>Book</dt><dd>Wurm &amp; Noé at <a href="https://www.donauschifffahrt.de/" target="_blank" rel="noopener">donauschifffahrt.de</a>, departing from the Danube quay by Rathausplatz. Turn up 15 minutes before; sailings roughly hourly through September.</dd></div>
+            <div><dt>Access</dt><dd>Level gangway from the quay on most departures.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Bohemian glass" data-mark="P" data-alt="Bohemian cut glass of the kind held in the Passau collection"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-glass"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Old town lanes and the Glass Museum</h3>
+          <p>The lanes behind the cathedral are Italian baroque, built by Italian architects after the 1662 fire, and pleasant to drift through without a plan. If it rains, the Glasmuseum in the Hotel Wilder Mann holds 30,000 pieces of Bohemian glass across four floors — an oddly hypnotic collection.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Streets free; Glasmuseum about €7 each · <b>€0–28</b> for four</dd></div>
+            <div><dt>Book</dt><dd>Walk in. Details at <a href="https://www.glasmuseum.de/" target="_blank" rel="noopener">glasmuseum.de</a>. It is on Rathausplatz, open afternoons.</dd></div>
+            <div><dt>Time</dt><dd>1–2 hours. Watch for the flood-level marks painted on the wall by the town hall.</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <h4>Passes and practicalities</h4>
+      <p>No city card is worth buying here — Passau is small and mostly free. Budget instead for a long lunch on Rathausplatz.</p>
+      <p><strong>If you have a spare afternoon,</strong> Passau is a two-hour direct train from Munich and an easy river gateway into Austria.</p>
+    </div>
+
+    <p class="subtotal">Passau, all five: about <b>€37–50</b> per person <span>· €150–200 for four</span></p>
+  </div>
+</section>
+
+<!-- ===================== LINZ ===================== -->
+<section class="port" id="linz">
+  <div class="port__spine"><span class="port__peg"></span><span class="port__km"><b>km 2135</b>Danube · Upper Austria</span></div>
+  <div>
+    <header class="port__head">
+      <p class="eyebrow">Stop four · Austria</p>
+      <h2>Linz</h2>
+      <p class="port__lede">The least obvious stop on this route and the most surprising. An industrial city that reinvented itself around digital art, with a flat old town, a glowing glass museum on the river, and a hundred-year-old tram that climbs a mountain.</p>
+      <ul class="facts">
+        <li>September: 10–20 °C</li>
+        <li>City centre is flat</li>
+        <li>Currency: euro</li>
+        <li>Excellent trams</li>
+      </ul>
+    </header>
+
+    <ol class="picks">
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Pöstlingbergbahn" data-mark="L" data-alt="The Pöstlingbergbahn mountain tram"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-tram"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Pöstlingbergbahn to the Pöstlingberg</h3>
+          <p>One of the steepest adhesion railways in the world, running from the main square up to a pilgrimage basilica with the Danube valley and the Alpine foothills laid out below. All the altitude, none of the effort. Time it for late afternoon.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€4.40–8.50 return depending on ticket type · <b>€18–34</b> for four</dd></div>
+            <div><dt>Book</dt><dd>No booking. Board Tram 50 at Hauptplatz; buy from the machine or via <a href="https://www.linzag.at/portal/en/private_customers/linz_ag_linien" target="_blank" rel="noopener">LINZ AG Linien</a>. Free with a 2- or 3-day Linz Card.</dd></div>
+            <div><dt>Time</dt><dd>Half a day with a coffee at the top. Last descent around 22.30 in summer.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Ars Electronica" data-mark="L" data-alt="The Ars Electronica Center on the Danube in Linz"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-screen"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Ars Electronica Center</h3>
+          <p>Austria's museum of the future, and the reason Linz is a UNESCO City of Media Arts. The centrepiece is Deep Space 8K — a room-sized 3D projection hall where you sit and watch the Alps, the Prado or the surface of Mars at wall scale. Entirely seated, entirely unlike anything else on this trip.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€2.80 for two hours, €6.70 for six, €14 all day · <b>€11–56</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://ars.electronica.art/center/en/" target="_blank" rel="noopener">ars.electronica.art</a> — reserve the Deep Space 8K slot first, then pick your visit date around it. Closed Mondays.</dd></div>
+            <div><dt>Warning</dt><dd>The Ars Electronica Festival runs 9–13 September 2026. The city fills and hotel rates jump; a festival day pass is around €35. Either plan for it deliberately or avoid those dates.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Lentos Kunstmuseum" data-mark="L" data-alt="The Lentos Kunstmuseum glass facade at night"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-museum"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Lentos Kunstmuseum</h3>
+          <p>Klimt, Schiele and Kokoschka in a 130-metre glass box on the riverbank that glows blue and violet after dark. Compact, one level, unhurried — a good hour when you want art without a marathon.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€10 each, reduced €6.50 · <b>€26–40</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.lentos.at/en" target="_blank" rel="noopener">lentos.at</a> or at the door. Open Tuesday to Sunday 10–18, Thursdays to 21. Sundays often carry a two-for-one deal — worth asking.</dd></div>
+            <div><dt>Time</dt><dd>1–1.5 hours. Ask about the reduced rate at the desk.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="New Cathedral, Linz" data-mark="L" data-alt="The Mariendom, Linz's New Cathedral"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-gothic"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Mariendom, the New Cathedral</h3>
+          <p>Austria's largest church by capacity — twenty thousand people — with neo-Gothic glass that includes a window showing Linz as it looked in 1900. Free, quiet, level, and five minutes from Landstraße.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Free · <b>€0</b></dd></div>
+            <div><dt>Book</dt><dd>Nothing needed. Tower climbs are occasional and ticketed separately — not recommended for this group.</dd></div>
+            <div><dt>Time</dt><dd>30 minutes.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Linz" data-mark="L" data-alt="The Danube waterfront at Linz"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-boat"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Mural Harbor by boat</h3>
+          <p>Europe's largest open-air graffiti gallery — more than three hundred works across the industrial port — seen from a boat, which is by far the best angle and the only comfortable one. An unusual, genuinely memorable ninety minutes.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>About €15 each · <b>€60</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.muralharbor.at/en/" target="_blank" rel="noopener">muralharbor.at</a> — book ahead, as sailings are limited and weather-dependent. Runs through September.</dd></div>
+            <div><dt>Time</dt><dd>90 minutes, seated throughout.</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <h4>Passes and practicalities</h4>
+      <p><strong>Linz Card: €16 for one day, €25 for two, €35 for three.</strong> Covers the Ars Electronica Center, Lentos, the Schlossmuseum, the Pöstlingbergbahn and all city trams and buses. Three attractions in a day and it has paid for itself. Buy at the tourist office on Hauptplatz or at <a href="https://www.linztourismus.at/en/" target="_blank" rel="noopener">linztourismus.at</a>.</p>
+      <p><strong>Single transit ticket €2.40, day pass €5.90.</strong> Trams are low-floor and level-boarding.</p>
+    </div>
+
+    <p class="subtotal">Linz, all five: about <b>€36–55</b> per person <span>· €145–220 for four, or roughly €25 each with a Linz Card</span></p>
+  </div>
+</section>
+
+<!-- ===================== VIENNA ===================== -->
+<section class="port" id="vienna">
+  <div class="port__spine"><span class="port__peg"></span><span class="port__km"><b>km 1929</b>Danube · Austria</span></div>
+  <div>
+    <header class="port__head">
+      <p class="eyebrow">Stop five · Austria</p>
+      <h2>Vienna</h2>
+      <p class="port__lede">The imperial capital, and the one city on this route where you will have to choose. Two palaces, one cathedral, one gallery and one evening of music is a full, satisfying, and honest three days — do not try to add a sixth.</p>
+      <ul class="facts">
+        <li>September: 12–23 °C, the best month</li>
+        <li>Flat centre, big distances</li>
+        <li>Currency: euro</li>
+        <li>Seniors 65+ discounted almost everywhere</li>
+      </ul>
+    </header>
+
+    <ol class="picks">
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Schönbrunn Palace" data-mark="V" data-alt="Schönbrunn Palace and its gardens"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-palace"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Schönbrunn Palace</h3>
+          <p>Fourteen hundred rooms, of which you see either twenty-two or forty. The Imperial Tour is the right length for most people; the Grand Tour adds the Rococo rooms and about half an hour. The gardens behind are free, enormous, and gently uphill to the Gloriette — take the Panorama Train if the walk looks long.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Imperial Tour about €22, Grand Tour about €28 each · <b>€88–112</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.schoenbrunn.at/en/tickets-and-prices/" target="_blank" rel="noopener">schoenbrunn.at</a> — timed entry, book at least a week ahead for September. Arrive for a 9.00 or 9.30 slot; coach groups land from 10.00.</dd></div>
+            <div><dt>Access</dt><dd>Lift access to the state rooms; ask at the visitor centre. U4 metro to Schönbrunn, then a level ten-minute walk.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Hofburg" data-mark="V" data-alt="The Hofburg palace in central Vienna"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-palace"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>The Hofburg: Sisi Museum and Imperial Apartments</h3>
+          <p>The winter palace, in the middle of town, covering Franz Joseph's apartments, the Sisi Museum and the imperial silver collection on one ticket. It is the better-told story of the two palaces and requires no travel to reach.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€17.50 adult, <strong>€16 for 65+</strong> · <b>€64–70</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.hofburg-wien.at/en/" target="_blank" rel="noopener">hofburg-wien.at</a>. Audio guide included. No timed-entry reservation needed.</dd></div>
+            <div><dt>Combined</dt><dd>The Sisi Ticket at about €43 bundles Schönbrunn, the Hofburg and the Furniture Museum — cheaper than buying two palaces separately.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Belvedere, Vienna" data-mark="V" data-alt="The Upper Belvedere palace and its reflecting pool"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-museum"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Upper Belvedere</h3>
+          <p>Klimt's <em>The Kiss</em>, the largest Klimt collection anywhere, and Schiele and Kokoschka besides, in a baroque summer palace with a formal garden running down the hill. Smaller and calmer than the two palaces above, and the single best art hour in Vienna.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>About €18 each · <b>€72</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.belvedere.at/en" target="_blank" rel="noopener">belvedere.at</a>, timed slot. Senior and combination rates available — check the ticket page before choosing.</dd></div>
+            <div><dt>Time</dt><dd>2 hours. Enter at the Upper Belvedere and walk down through the gardens, not up.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="St. Stephen's Cathedral, Vienna" data-mark="V" data-alt="St Stephen's Cathedral and its tiled roof"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-gothic"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>St Stephen's Cathedral</h3>
+          <p>The Gothic heart of the city, with a tiled roof you will recognise instantly. The rear of the nave is free to enter; the all-inclusive ticket adds the full nave, the catacombs, the treasury and both towers. Crucially, the north tower has a <em>lift</em> — the south tower is 343 steps.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>All-inclusive €25 each; free to enter the rear nave · <b>€0–100</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.stephanskirche.at/" target="_blank" rel="noopener">stephanskirche.at</a> or at the desk inside. No need to book ahead.</dd></div>
+            <div><dt>Tip</dt><dd>If budget matters, skip the all-inclusive and pay just for the north tower lift — the roof-level view is the part worth having.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Vienna State Opera" data-mark="V" data-alt="The Vienna State Opera house"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-music"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>An evening of music</h3>
+          <p>Non-negotiable in this city. Options run from standing places at the State Opera for a few euros to a Mozart-and-Strauss concert in period dress in the Musikverein or at Schönbrunn. The tourist-facing concerts are unashamedly a show; the State Opera and the Musikverein are the real thing. Either is a good night.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€45–90 each for a decent seat · <b>€180–360</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.wiener-staatsoper.at/en/" target="_blank" rel="noopener">wiener-staatsoper.at</a> or <a href="https://www.musikverein.at/en" target="_blank" rel="noopener">musikverein.at</a> direct, several weeks ahead for a September date.</dd></div>
+            <div><dt>Note</dt><dd>The State Opera season resumes in early September. Check the calendar before fixing your dates.</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <h4>Passes and practicalities</h4>
+      <p><strong>Skip the Vienna Pass</strong> at €84 for one day — with five attractions spread over three days it will not repay itself. Buy individual tickets and claim the senior rate.</p>
+      <p><strong>Carry a passport or ID.</strong> The 65+ discount is offered widely in Vienna but almost always needs proof of age at the desk.</p>
+      <p><strong>Public transport:</strong> a 72-hour ticket from <a href="https://www.wienerlinien.at/" target="_blank" rel="noopener">Wiener Linien</a> is around €22 and covers the U-Bahn, trams and buses, all of which are step-free. Distances between the sights are larger than the map suggests.</p>
+    </div>
+
+    <p class="subtotal">Vienna, all five: about <b>€120–235</b> per person <span>· €480–940 for four, driven mostly by concert seats</span></p>
+  </div>
+</section>
+
+<!-- ===================== BRATISLAVA ===================== -->
+<section class="port" id="bratislava">
+  <div class="port__spine"><span class="port__peg"></span><span class="port__km"><b>km 1868</b>Danube · Slovakia</span></div>
+  <div>
+    <header class="port__head">
+      <p class="eyebrow">Stop six · Slovakia</p>
+      <h2>Bratislava</h2>
+      <p class="port__lede">An hour downstream from Vienna and a different world — smaller, cheaper, less polished and considerably more relaxed. A day is genuinely enough, and the old town is tiny enough to see at a stroll.</p>
+      <ul class="facts">
+        <li>September: 11–23 °C</li>
+        <li>Old town flat; castle is a climb</li>
+        <li>Currency: euro</li>
+        <li>Noticeably cheaper than Austria</li>
+      </ul>
+    </header>
+
+    <ol class="picks">
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Michael's Gate" data-mark="B" data-alt="Michael's Gate in Bratislava's old town"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-gate"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Old town on foot</h3>
+          <p>Michael's Gate, the main square, the Primate's Palace with its English tapestries, and Čumil — the bronze workman peering out of a manhole. It is compact, flat and full of terraces. A guided walk is worth it here because the twentieth-century history is not visible in the buildings and needs telling.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Free to wander; guided walk €15–20 each · <b>€60–80</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.visitbratislava.com/" target="_blank" rel="noopener">visitbratislava.com</a> for official tours. Free tip-based walking tours leave daily from the main square — no booking, tip €10–15 each.</dd></div>
+            <div><dt>Time</dt><dd>2 hours. Everything is within four hundred metres.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Bratislava Castle" data-mark="B" data-alt="Bratislava Castle above the Danube"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-fortress"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Bratislava Castle</h3>
+          <p>The white box on the hill, rebuilt and housing the Slovak National Museum's history collection, with terraces looking over the Danube into Austria. The grounds and viewpoints are free — the ticket is only for the museum inside.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Museum about €10 each; grounds free · <b>€0–40</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.snm.sk/" target="_blank" rel="noopener">snm.sk</a> or at the gate. Closed Mondays.</dd></div>
+            <div><dt>Access</dt><dd>The walk up from the old town is steep and cobbled. Take a taxi or the Prešporáčik road train from the main square — about €12 each return — and walk back down.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Church of St. Elizabeth, Bratislava" data-mark="B" data-alt="The Blue Church of St Elizabeth"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-bluechurch"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Blue Church of St Elizabeth</h3>
+          <p>A pale blue Art Nouveau church that looks like it was iced rather than built — one of the most photographed buildings in Slovakia and completely free. A flat ten-minute walk east of the old town.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Free · <b>€0</b></dd></div>
+            <div><dt>Book</dt><dd>Nothing needed, but the interior opens only around morning and evening mass. Check the times before walking over, or accept that the outside is the point.</dd></div>
+            <div><dt>Time</dt><dd>30 minutes including the walk.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Devín Castle" data-mark="B" data-alt="The ruins of Devín Castle on its cliff"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-ruin"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Devín Castle</h3>
+          <p>Dramatic ruins on a cliff where the Morava joins the Danube, on the old Iron Curtain line — there is a memorial here to those shot trying to cross. Half a day, and the most atmospheric thing in the region.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Entry about €8 each; bus fare a couple of euros · <b>€35–45</b> for four</dd></div>
+            <div><dt>Book</dt><dd>No booking. Bus 28 or 29 from Most SNP under the UFO bridge, 20 minutes, then a five-minute walk. Public transport is included with the Bratislava Card.</dd></div>
+            <div><dt>Access</dt><dd>The site is a working ruin — uneven ground, loose steps, exposed. Sensible for steady walkers, hard going otherwise. The lower terraces alone still give you the confluence view.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Most SNP" data-mark="B" data-alt="The UFO tower on the SNP bridge"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-ufo"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>UFO observation deck</h3>
+          <p>A lift up the pylon of the SNP bridge to a flying-saucer deck ninety-five metres above the Danube, with the castle on one side and the Communist-era housing blocks of Petržalka on the other. It explains the city's shape in about four minutes.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>About €12 each; free if you dine in the restaurant · <b>€48</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.u-f-o.sk/en/" target="_blank" rel="noopener">u-f-o.sk</a> — turn up for the deck; reserve if you want a table. Sunset is the slot to aim for.</dd></div>
+            <div><dt>Time</dt><dd>45 minutes. Lift all the way, no stairs.</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <h4>Passes and practicalities</h4>
+      <p><strong><a href="https://www.visitbratislava.com/bratislava-card/" target="_blank" rel="noopener">Bratislava Card</a>, about €20 for 24 hours:</strong> includes all public transport, a free guided old-town walk and discounts at the castle and museums. Worth it if you do Devín, since it covers the bus both ways.</p>
+      <p><strong>Getting here:</strong> hourly trains from Vienna Hauptbahnhof take about an hour and cost roughly €16 return with the EURegio ticket — book at <a href="https://www.oebb.at/en" target="_blank" rel="noopener">oebb.at</a>. <a href="https://www.twincityliner.com/en" target="_blank" rel="noopener">Twin City Liner</a> catamarans run the Danube from Vienna in 75 minutes for around €35 each way — the more scenic option.</p>
+    </div>
+
+    <p class="subtotal">Bratislava, all five: about <b>€45–65</b> per person <span>· €180–260 for four</span></p>
+  </div>
+</section>
+
+<!-- ===================== BUDAPEST ===================== -->
+<section class="port" id="budapest">
+  <div class="port__spine"><span class="port__peg"></span><span class="port__km"><b>km 1646</b>Danube · Hungary</span></div>
+  <div>
+    <header class="port__head">
+      <p class="eyebrow">Stop seven · Hungary</p>
+      <h2>Budapest</h2>
+      <p class="port__lede">The finish, and the most theatrical city of the seven — two towns on opposite banks, thermal water under both, and a parliament building designed to be looked at from the river at night. Note that ticket prices here are quoted in forint and Canadians pay the non-EU rate at the Parliament.</p>
+      <ul class="facts">
+        <li>September: 13–25 °C, warm</li>
+        <li>Pest flat; Buda is hills</li>
+        <li>Currency: forint, not euro</li>
+        <li>Cheapest city on the route</li>
+      </ul>
+    </header>
+
+    <ol class="picks">
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Hungarian Parliament Building" data-mark="H" data-alt="The Hungarian Parliament Building from the Danube"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-parliament"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Hungarian Parliament</h3>
+          <p>Europe's largest parliament building, and inside it is gold leaf, a 96-step ceremonial staircase and the Hungarian crown jewels under guard. You cannot go in unaccompanied — every visit is a 45-minute guided tour, and they sell out one to three weeks ahead in September.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Non-EU adult HUF 14,000 (about €36); EEA citizens pay HUF 7,000 · <b>about €145</b> for four</dd></div>
+            <div><dt>Book</dt><dd>Official ticketing only, at <a href="https://www.jegymester.hu/parlament" target="_blank" rel="noopener">jegymester.hu/parlament</a>. Book the moment your dates are fixed. Buy the correct nationality ticket — ID is checked, and a Canadian passport means the non-EU rate.</dd></div>
+            <div><dt>Access</dt><dd>Step-free and lift-served, but email the visitor office in advance if anyone uses a wheelchair. Allow 15 minutes for security on top of the tour.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Széchenyi Thermal Bath" data-mark="H" data-alt="The outdoor pools at Széchenyi Thermal Bath"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-bath"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Széchenyi Thermal Baths</h3>
+          <p>Eighteen pools under neo-baroque domes, fed by a spring 1,200 metres down, with old men playing chess in the outdoor thermal pool. The warm water is genuinely good for stiff joints after two weeks of travel, and a morning here is the best rest day on this itinerary.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>About HUF 13,200 (€35) online on a weekday · <b>about €140</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.szechenyifurdo.hu/en" target="_blank" rel="noopener">szechenyifurdo.hu</a> — online is cheaper than the gate and guarantees entry when capacity limits apply. Go on a weekday morning; weekends are packed.</dd></div>
+            <div><dt>Bring</dt><dd>Swimsuit, towel, flip-flops and a cabin rather than a locker. Floors are wet and tiled — the flip-flops matter.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Fisherman's Bastion" data-mark="H" data-alt="The white turrets of Fisherman's Bastion"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-bastion"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Castle Hill: Fisherman's Bastion and Matthias Church</h3>
+          <p>The best view in the city, from a set of fairy-tale white turrets built purely as a lookout, next to a church with a patterned tiled roof and a Baroque-Gothic interior worth the entry. The upper terraces charge a small fee; the lower ones are free and the view is nearly as good.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>Bastion upper terrace about HUF 1,500 (€4); Matthias Church about HUF 2,900 (€7.50) · <b>about €46</b> for four</dd></div>
+            <div><dt>Book</dt><dd>At the door for both; church details at <a href="https://www.matyas-templom.hu/" target="_blank" rel="noopener">matyas-templom.hu</a>. The Buda Castle funicular from the Chain Bridge saves the hill climb — around HUF 4,000 (€10) one way; bus 16 from Deák tér does the same job for a transit fare.</dd></div>
+            <div><dt>Time</dt><dd>Half a day with a coffee. Go early or after five to avoid the coach parties.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="Széchenyi Chain Bridge" data-mark="H" data-alt="The Chain Bridge lit at night over the Danube"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-bridge"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>Evening Danube cruise</h3>
+          <p>Do this on your last night. The Parliament, Buda Castle and all the bridges are floodlit and the city was, frankly, designed to be seen this way from the water. An hour, a drink, a seat, no walking.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>€14–25 each with a welcome drink · <b>€56–100</b> for four</dd></div>
+            <div><dt>Book</dt><dd><a href="https://www.getyourguide.com/budapest-l30/" target="_blank" rel="noopener">GetYourGuide</a> or the operator direct; a day or two ahead is enough. Departures from the Pest embankment near Vigadó tér. Dinner cruises run €60–90 each and are usually not worth the premium for the food.</dd></div>
+            <div><dt>Timing</dt><dd>Sunset in mid-September is around 19.15 — take the 19.30 or 20.00 sailing for the lights.</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="pick">
+        <div class="shot-cell"><div class="shot" data-wiki="St. Stephen's Basilica" data-mark="H" data-alt="St Stephen's Basilica in Budapest"><svg class="shot__art" viewBox="0 0 120 90" aria-hidden="true"><use href="#a-basilica"/></svg></div><span class="shot__credit">Wikimedia Commons</span></div>
+        <div class="pick__body">
+          <h3>St Stephen's Basilica and the panorama terrace</h3>
+          <p>The largest church in Budapest, holding the mummified right hand of Hungary's first king, with a 360-degree terrace around the dome. There is a lift for most of the way up — a rare thing among European church towers.</p>
+          <dl class="meta">
+            <div><dt>Cost</dt><dd>About HUF 3,000–4,000 (€8–10) each including the terrace · <b>€32–40</b> for four</dd></div>
+            <div><dt>Book</dt><dd>At the door, or <a href="https://www.bazilika.biz/en/" target="_blank" rel="noopener">bazilika.biz</a>. Organ concerts are held here most weeks — tickets €20–35, and the acoustics justify it.</dd></div>
+            <div><dt>Time</dt><dd>1 hour. It is a level five-minute walk from the Parliament.</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <h4>Passes and practicalities</h4>
+      <p><strong>Budapest Card, about HUF 13,900 (€36) for 72 hours:</strong> unlimited transport, free entry to Lukács Baths and the National Gallery, one free river cruise and 20% off Széchenyi. It roughly breaks even if you use all of it. Buy at <a href="https://www.budapestinfo.hu/" target="_blank" rel="noopener">budapestinfo.hu</a>.</p>
+      <p><strong>Money:</strong> Hungary uses the forint. Pay by card wherever possible, decline the machine's offer to charge you in euros or dollars, and avoid the airport and street exchange booths.</p>
+      <p><strong>Taxis:</strong> only use Bolt or a booked Főtaxi. Do not flag one on the street.</p>
+    </div>
+
+    <p class="subtotal">Budapest, all five: about <b>€105–120</b> per person <span>· €420–480 for four</span></p>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== CLOSING ===================== -->
+<section class="closing wrap">
+  <h2>What it comes to</h2>
+  <p>Attractions and activities only — no accommodation, meals, or transport between cities. The range reflects the choices flagged in each section, mainly whether you take the fuller palace tour and how good a concert seat you buy in Vienna.</p>
+
+  <div class="tablescroll">
+  <table>
+    <caption>Estimated cost of all five picks, per city</caption>
+    <thead>
+      <tr><th>City</th><th>Per person</th><th>Group of four</th><th>The line item to watch</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Amsterdam</td><td class="num">€116–135</td><td class="num">€465–540</td><td>The half-day countryside tour</td></tr>
+      <tr><td>Salzburg</td><td class="num">€105–120</td><td class="num">€420–480</td><td>Sound of Music tour, €60 each</td></tr>
+      <tr><td>Passau</td><td class="num">€37–50</td><td class="num">€150–200</td><td>Nothing — this is the cheap day</td></tr>
+      <tr><td>Linz</td><td class="num">€36–55</td><td class="num">€145–220</td><td>Linz Card cuts this to about €25 each</td></tr>
+      <tr><td>Vienna</td><td class="num">€120–235</td><td class="num">€480–940</td><td>Concert seats, €45–90 each</td></tr>
+      <tr><td>Bratislava</td><td class="num">€45–65</td><td class="num">€180–260</td><td>Transport out to Devín</td></tr>
+      <tr><td>Budapest</td><td class="num">€105–120</td><td class="num">€420–480</td><td>Parliament at the non-EU rate</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td>Total</td><td class="num">€564–780</td><td class="num">€2,260–3,120</td><td></td></tr>
+    </tfoot>
+  </table>
+  </div>
+
+  <h3>Book these first</h3>
+  <p>Four things on this list sell out and will dictate your dates. Everything else can wait.</p>
+  <ul>
+    <li><strong><a href="https://www.annefrank.org/en/museum/tickets/" target="_blank" rel="noopener">Anne Frank House</a></strong> — tickets release about six weeks ahead and go the same day.</li>
+    <li><strong><a href="https://www.jegymester.hu/parlament" target="_blank" rel="noopener">Hungarian Parliament</a></strong> — one to three weeks ahead in September.</li>
+    <li><strong><a href="https://www.vangoghmuseum.nl/en/visit/tickets" target="_blank" rel="noopener">Van Gogh Museum</a></strong> — online only, popular slots gone days in advance.</li>
+    <li><strong><a href="https://www.wiener-staatsoper.at/en/" target="_blank" rel="noopener">Vienna State Opera</a></strong> or the <a href="https://www.musikverein.at/en" target="_blank" rel="noopener">Musikverein</a> — weeks ahead for a good seat, and check the season calendar first.</li>
+  </ul>
+
+  <h3>Travelling this route in September</h3>
+  <ul>
+    <li><strong>The weather splits.</strong> Amsterdam is 12–19 °C and wet; Budapest is 13–25 °C and often summery. Pack for both, in layers, with one properly waterproof jacket each.</li>
+    <li><strong>Ask for the senior rate everywhere.</strong> Austria and Hungary discount widely at 65 and sometimes 60. It is rarely advertised and almost always needs a passport at the desk. Over seven cities it adds up.</li>
+    <li><strong>Cobbles are the real obstacle,</strong> not distance — Salzburg, Passau and Bratislava's old towns are all uneven. Firm-soled shoes with grip, and a walking pole if anyone already uses one.</li>
+    <li><strong>Take the funicular, the lift and the shuttle bus.</strong> Hohensalzburg, Veste Oberhaus, the Pöstlingberg, Buda Castle and Bratislava Castle all have a paid alternative to the climb. Every one of them is worth the few euros.</li>
+    <li><strong>Plan one genuinely empty day,</strong> ideally the Széchenyi baths in Budapest. Seven cities is a lot, and the group will feel it around city five.</li>
+    <li><strong>Currencies:</strong> euros everywhere except Hungary, which uses the forint. Always decline a card machine's offer to bill you in your home currency — the rate is poor.</li>
+    <li><strong>Insurance:</strong> Canadian travellers need private travel medical insurance for all seven countries. Arrange it before you leave and carry the policy number.</li>
+  </ul>
+
+  <h3>A note on the numbers</h3>
+  <p>Every price here is a published 2026 adult rate collected in mid-2026 from operators and official sites, converted at approximate rates where a city quotes in forint. European attractions revise prices each season and some raise them mid-year. Confirm each figure on the official site as you book, and check the current euro and forint rate against the Canadian dollar on the day you pay.</p>
+</section>
+
+<footer class="wrap">
+  <p>Amsterdam · Salzburg · Passau · Linz · Vienna · Bratislava · Budapest — September itinerary for four.</p>
+  <p>Every entry carries a drawn illustration built into this page. Where the network allows, a photograph loads over it from <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> through the Wikipedia API. Individual images remain the copyright of their photographers under the licences shown on Commons.</p>
+</footer>
+
+<script>
+(function () {
+  var slots = document.querySelectorAll('.shot[data-wiki]');
+
+  function load(slot) {
+    var title = slot.getAttribute('data-wiki');
+    var url = 'https://en.wikipedia.org/api/rest_v1/page/summary/' +
+              encodeURIComponent(title.replace(/ /g, '_'));
+
+    fetch(url, { headers: { 'Accept': 'application/json' } })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (data) {
+        var src = (data.thumbnail && data.thumbnail.source) ||
+                  (data.originalimage && data.originalimage.source);
+        if (!src) throw new Error('no image');
+
+        var img = new Image();
+        img.alt = slot.getAttribute('data-alt') || title;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.onload = function () {
+          slot.appendChild(img);
+        };
+        img.src = src;
+      })
+      .catch(function () { /* placeholder hatching stays in place */ });
+  }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { load(e.target); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '400px' });
+    slots.forEach(function (s) { io.observe(s); });
+  } else {
+    slots.forEach(load);
+  }
+})();
+</script>
+
+</body>
+</html>
